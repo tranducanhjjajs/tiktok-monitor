@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20 03:56:25",
+  "updated_at": "2026-12-20 04:22:38",
   "accounts": [
     {
       "username": "coniuthayhai8a",
-      "status": "active",
-      "followers": 105,
-      "checked_at": "2026-12-20 03:56:24",
-      "note": ""
+      "status": "error",
+      "followers": null,
+      "checked_at": "2026-12-20 04:22:38",
+      "note": "Bị chặn hoặc không đọc được dữ liệu"
     }
   ]
 }
